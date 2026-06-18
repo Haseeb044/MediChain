@@ -1,0 +1,26 @@
+Register error: Error: Doctor validation failed: specialization: Path `specialization` is required.
+    at ValidationError.inspect (E:\Flutter Projects\hospital_management_system\backend\node_modules\mongoose\lib\error\validation.js:52:26)
+    at formatValue (node:internal/util/inspect:809:19)
+    at inspect (node:internal/util/inspect:368:10)
+    at formatWithOptionsInternal (node:internal/util/inspect:2307:40)
+    at formatWithOptions (node:internal/util/inspect:2169:10)
+    at console.value (node:internal/console/constructor:340:14)
+    at console.warn (node:internal/console/constructor:381:61)
+    at exports.register (E:\Flutter Projects\hospital_management_system\backend\controllers\authController.js:63:13)
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5) {
+  errors: {
+    specialization: ValidatorError: Path `specialization` is required.
+        at validate (E:\Flutter Projects\hospital_management_system\backend\node_modules\mongoose\lib\schemaType.js:1440:13)
+        at SchemaType.doValidate (E:\Flutter Projects\hospital_management_system\backend\node_modules\mongoose\lib\schemaType.js:1424:7)
+        at E:\Flutter Projects\hospital_management_system\backend\node_modules\mongoose\lib\document.js:3134:18
+        at process.processTicksAndRejections (node:internal/process/task_queues:85:11) {
+      properties: [Object],
+      kind: 'required',
+      path: 'specialization',
+      value: '',
+      reason: undefined,
+      [Symbol(mongoose#validatorError)]: true
+    }
+  },
+  _message: 'Doctor validation failed'
+}

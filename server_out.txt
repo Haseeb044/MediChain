@@ -1,0 +1,2 @@
+MongoDB connected: ac-xm1dfd8-shard-00-01.2lpemqh.mongodb.net
+Server running on port 4000
